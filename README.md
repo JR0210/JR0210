@@ -6,15 +6,15 @@ Currently @**TLA** as their **Frontend SME**. Mostly frontend, often full-stack,
 
 ## What I'm building
 
-🚗 **[TrackAtlas](https://www.trackatlas.co.uk)** — UK track day aggregator with automated ingestion across 7 providers, MCP integration, and a predictive filtering system that stops you searching yourself into a dead end.
+🏠 **Property Ranker** — save Rightmove, Zoopla and OnTheMarket listings in one click, then score, compare and argue about them as a household. It reads the scores off a listing's EPC chart image to help find the exact home on the government register, adds crime, flood risk, broadband and deprivation data, and never lets missing data improve a score. Started as a page that sorted Rightmove links; now a Next.js web app and MV3 browser extension. In private use.
 
-🏠 **[Property Ranker](https://property-ranker.vercel.app/)** — geospatial property comparison using UK Police API, Just Eat proximity, and Turf.js. **V2 is in progress**: a web app and browser extension with shared domain logic, geospatial enrichment, and property history. Also the guinea pig for my dark factory setup, because apparently buying a house wasn't enough of a project on its own.
+🤖 **Dark factory** — a local delivery runner that routes work between Claude Code and Codex, handles quotas and handovers, verifies the results and recovers when things go wrong. Grew out of the pipeline that builds Property Ranker; now a standalone project with its own desktop app. The aim is less babysitting.
 
-🤖 **Dark factory** — building the pipeline while it builds Property Ranker V2. Claude Code and Codex agents picking up scoped tasks, working in isolated Git worktrees, running checks, reviewing changes, and recovering when things go wrong. The aim is less babysitting; getting there is currently a project of its own.
+🚗 **[TrackAtlas](https://www.trackatlas.co.uk)** — UK track day aggregator with automated ingestion across 6 providers, and a predictive filtering system that stops you searching yourself into a dead end. Being redesigned for a relaunch: pick a circuit by its actual track shape, across the UK and Europe.
 
-🎮 **Game Server Browser** — Next.js dashboard integrating Contentful, Pterodactyl, and GameDig with SWR polling.
+🗂️ **[Tab Toolkit](https://github.com/alethisoft/tab-toolkit)** — open-source, local-first Chrome extension for searching, exporting and organising tabs, with saved workspaces. No accounts, no analytics.
 
-🏎️ **AutoRaider** — browser extension that enhanced AutoTrader listings. RIP after markup changes.
+🏎️ **AutoRaider** — browser extension that enhances AutoTrader listings. Killed by markup changes, now being resurrected, partly by the dark factory.
 
 ## Stack
 
